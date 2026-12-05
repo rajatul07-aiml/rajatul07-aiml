@@ -14,7 +14,7 @@ I build, experiment, and learn by working on real problems.
 
 Interested in **AI/ML, software development, automation, and cybersecurity**.
 
-[GitHub](https://github.com/rajatul07-aiml) · [LinkedIn](https://linkedin.com/in/atul-raj) · [Email](mailto:atulraj4698@gmail.com)
+[GitHub](https://github.com/rajatul07-aiml) · [LinkedIn](https://www.linkedin.com/in/atul-raj-515103430?utm_source=share_via&utm_content=profile&utm_medium=member_android) · [Email](mailto:atulraj4698@gmail.com)
 
 </div>
 
